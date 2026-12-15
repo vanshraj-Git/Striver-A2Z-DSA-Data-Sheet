@@ -1,4 +1,4 @@
-//Pattern 14
+//Pattern 16
 /*
 A
 BB
@@ -8,7 +8,7 @@ EEEEE
  */
 
 import java.util.Scanner;
-public class pattern1{
+public class pattern16{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter n = ");
