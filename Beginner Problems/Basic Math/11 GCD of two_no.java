@@ -26,6 +26,26 @@ Constraints:
 
 //First approach (without making array just check both number at same time)
 
+Euclidean Algorithm (Optimal Solution)
+class Solution {
+    public int GCD(int n1, int n2) {
+        // Convert both numbers to non-negative values first. 
+        int a = Math.abs(n1);
+        int b = Math.abs(n2);
+        if (a == 0 && b == 0) {
+            return 0;
+        }
+        while (b != 0) {
+            int temp = b;
+            b = a % b; 
+            a = temp;
+        }
+        return a;
+    }
+}
+
+
+OR (brute force)
   class Solution {
     public int GCD(int n1, int n2) {
         int gcd=1;
@@ -47,3 +67,4 @@ Constraints:
         return gcd;
     }
 }
+
