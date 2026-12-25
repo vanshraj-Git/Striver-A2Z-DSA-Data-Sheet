@@ -13,8 +13,12 @@ Input: n=6, arr = [1,2,1,1,5,1]
 
 Output: 11
 
-Explanation: Sum of all the elements is 1+2+1+1+5+1 = 11 */
+Explanation: Sum of all the elements is 1+2+1+1+5+1 = 11 
 
+Constraints:
+1 <= n <= 105
+1 <= arr[i] <= 104
+*/
 
 public class basic_array{
     public static void main(String args[]){
