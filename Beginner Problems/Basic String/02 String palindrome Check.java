@@ -20,7 +20,7 @@ Constraints:
 1 <= s.length <= 105
 s consist of only uppercase and lowercase English characters.*/
 
-//TC-O(n) and SC-O(1)
+//TC-O(n) and SC-O(n)
 class Solution {   
     public boolean palindromeCheck(String s) {
         char arr[]=s.toCharArray(); //String turned into array
