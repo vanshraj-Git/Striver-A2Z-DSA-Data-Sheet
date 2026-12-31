@@ -22,6 +22,10 @@ Example 3:
 Input : s = "0032579"
 Output:
 "32579"
+
+Constraints:
+1 <= s.length <= 103
+'0' <= s[i] <= '9'
 */
 
 class Solution {    
